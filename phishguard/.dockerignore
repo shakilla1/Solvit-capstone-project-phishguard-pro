@@ -1,0 +1,32 @@
+# Python virtual environments
+phishguard-flask/venv/
+phishguard-flask/__pycache__/
+phishguard-flask/**/__pycache__/
+phishguard-flask/**/*.pyc
+phishguard-flask/**/*.pyo
+
+# SQLite database (Docker uses a named volume)
+phishguard-flask/*.db
+phishguard-flask/instance/
+
+# Node modules (re-installed in Docker build)
+Solvit-Africa_Capstone-project-main/vue-app/node_modules/
+Solvit-Africa_Capstone-project-main/vue-app/dist/
+
+# Git
+.git/
+.gitignore
+
+# Zip source archive
+*.zip
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
